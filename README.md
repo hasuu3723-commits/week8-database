@@ -1,1 +1,1 @@
-# week8-database
+# week-8-database-assignment
